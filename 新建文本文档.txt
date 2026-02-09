@@ -1,0 +1,1 @@
+python json_to_txt_convert.py --input "C:\Users\AI\Desktop\img" --classes "C:\Users\AI\Desktop\img\classes.txt"
